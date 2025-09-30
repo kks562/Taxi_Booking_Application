@@ -1,0 +1,82 @@
+[
+  {
+    "customer": {
+      "name": "kk",
+      "currentLocation": 10
+    },
+    "taxi": {
+      "id": 1,
+      "driverName": "kavin",
+      "available": true,
+      "currentLocation": 11,
+      "ratingSum": 5.0,
+      "ratingCount": 1
+    },
+    "destination": 11,
+    "fare": 10
+  },
+  {
+    "customer": {
+      "name": "kk",
+      "currentLocation": 10
+    },
+    "taxi": {
+      "id": 1,
+      "driverName": "kavin",
+      "available": true,
+      "currentLocation": 15,
+      "ratingSum": 7.0,
+      "ratingCount": 2
+    },
+    "destination": 11,
+    "fare": 10
+  },
+  {
+    "customer": {
+      "name": "sekhar",
+      "currentLocation": 10
+    },
+    "taxi": {
+      "id": 1,
+      "driverName": "kavin",
+      "available": true,
+      "currentLocation": 15,
+      "ratingSum": 7.0,
+      "ratingCount": 2
+    },
+    "destination": 15,
+    "fare": 50
+  },
+  {
+    "customer": {
+      "name": "A1",
+      "currentLocation": 180
+    },
+    "taxi": {
+      "id": 3,
+      "driverName": "jokesh",
+      "available": true,
+      "currentLocation": 200,
+      "ratingSum": 4.0,
+      "ratingCount": 1
+    },
+    "destination": 200,
+    "fare": 200
+  },
+  {
+    "customer": {
+      "name": "mm",
+      "currentLocation": 88
+    },
+    "taxi": {
+      "id": 2,
+      "driverName": "krishna",
+      "available": true,
+      "currentLocation": 800,
+      "ratingSum": 0.0,
+      "ratingCount": 0
+    },
+    "destination": 800,
+    "fare": 7120
+  }
+]
